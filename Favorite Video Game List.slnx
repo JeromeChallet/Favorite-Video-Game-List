@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Favorite Video Game List.vcxproj" />
+  <Project Path="Favorite Video Game List.vcxproj" Id="e999835d-9bc0-4948-90fd-15167b0b1342" />
 </Solution>

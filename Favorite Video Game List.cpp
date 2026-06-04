@@ -15,10 +15,40 @@
 // change the ranking of a game in the list by entering the corresponding number and the new ranking number, and the list will update accordingly with the game moving to the new ranking position while keeping its name unchanged. but this will update the ranking numbers of the other games in the list accordingly to maintain the correct ranking order.
 
 #include <iostream>
+#include <string>
+#include <vector>
+#include <iterator>
+#include <algorithm>
+#include <ctime>
+
+using namespace std;
 
 int main()
 {
-    std::cout << "Hello World!\n";
+	vector<string> favoriteGamesVector;
+	string userInput;
+	vector<string>::iterator favoriteGameIterator;
+	srand(static_cast<unsigned int>(time(0)));
+	enum MenuOptions { ViewGames = 1, RemoveGame, AddGame, ClearGames, UpdateGame, SearchGame, SortGames, ShuffleGames, ChangeRanking, Quit };
+
+	cout << "\nMy favorite video game list:";
+	if (favoriteGamesVector.size() == 0)
+	{
+		cout << "\nPlease add a game to the list.";
+	}else
+	{
+		for (int i = 0; i < favoriteGamesVector.size(); i++)
+		{
+			cout << "\n" << i + 1 << ". " << favoriteGamesVector[i];
+		};
+	}
+
+	cout << "\n\nWhich game would you like to add to the list? (type 'quit' to exit)";
+	cin >> userInput;
+	favoriteGamesVector.push_back(userInput);
+
+
+	return 0;
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
