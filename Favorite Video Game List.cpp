@@ -1,5 +1,18 @@
 // Favorite Video Game List.cpp : This file contains the 'main' function. Program execution begins and ends there.
-//
+// using vectors to store the list of favorite video games, and implementing functions to add, remove, view, clear, update, search, sort, shuffle, and change the ranking of games in the list.
+
+// add game names to the list and display the list of favorite video games.
+// adding a game to the list will autoatically add a number to the game name, starting with 1 for the first game added, 2 for the second game added, and so on.
+// those nubers represent the favorite video game list ranking, with 1 being the most favorite game and the highest number being the least favorite game.
+// remove a game from the list by entering the corresponding number, and the list will update accordingly, with the remaining games shifting up to fill the gap left by the removed game.
+// view the current list of favorite video games, which will display the game names along with their corresponding numbers in the ranking order.
+// clear the entire list of favorite video games, which will remove all games and reset the ranking numbers back to 1 for the next game added.
+// exit the program when they are finished managing their favorite video game list typing quit
+// update the name of a game in the list by entering the corresponding number and the new name, and the list will update accordingly with the new game name while keeping the same ranking number.
+// search for a game in the list by entering a keyword, and the program will display all games that contain the keyword along with their corresponding numbers in the ranking order.
+// sort the list of favorite video games alphabetically, which will rearrange the games in alphabetical order while keeping their corresponding numbers in the ranking order.
+// shuffle the list of favorite video games randomly, which will rearrange the games in a random order while keeping their corresponding numbers in the ranking order. and return one game name randomly
+// change the ranking of a game in the list by entering the corresponding number and the new ranking number, and the list will update accordingly with the game moving to the new ranking position while keeping its name unchanged. but this will update the ranking numbers of the other games in the list accordingly to maintain the correct ranking order.
 
 #include <iostream>
 
